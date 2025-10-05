@@ -7,15 +7,13 @@ GitHub Releases for SuperBoox
 
 # Superboox
 
-[How it works](https://www.superboox.com/#how-it-works) | [Pricing](https://www.superboox.com/#pricing) | [Contact us](https://www.superboox.com/#) | Log in | [Join Private Beta](https://docs.google.com/forms/d/e/1FAIpQLScEofpc8alxotOn5j_s9oApGcwOgeX4W3Fl630YnCyOc8l_ew/viewform)
+[How it works](https://www.superboox.com/#how-it-works) | [Pricing](https://www.superboox.com/#pricing) | [Contact us](https://www.superboox.com/#) | Log in
 
 AI-POWERED BOOKKEEPING
 
 # Accounting made simple
 
 No accounting skills needed. Just chat with our AI and watch as Superboox handles your double-entry bookkeeping automatically.
-
-[Join Private Beta](https://docs.google.com/forms/d/e/1FAIpQLScEofpc8alxotOn5j_s9oApGcwOgeX4W3Fl630YnCyOc8l_ew/viewform)
 
 Learn more
 
@@ -89,7 +87,7 @@ Get insights with automatically generated financial reports
 
 Join thousands of business owners who've already made the switch to AI-powered bookkeeping.
 
-[Start Your Free Trial](https://docs.google.com/forms/d/e/1FAIpQLScEofpc8alxotOn5j_s9oApGcwOgeX4W3Fl630YnCyOc8l_ew/viewform)
+Start Your Free Trial
 
 No credit card required • 7-day free trial • Cancel anytime
 
