@@ -7,7 +7,7 @@ Versions GitHub pour SuperBoox
 
 # Superboox
 
-[Comment ça marche](https://www.superboox.com/#how-it-works) | [Tarifs](https://www.superboox.com/#pricing) | [Contactez-nous](https://www.superboox.com/#) | Connexion
+Comment ça marche | Tarifs | Contactez-nous | Connexion
 
 COMPTABILITÉ ALIMENTÉE PAR L'IA
 
@@ -101,21 +101,21 @@ La comptabilité alimentée par l'IA qui simplifie la comptabilité pour tout le
 
 ### Produit
 
-- [Fonctionnalités](https://www.superboox.com/#)
-- [Tarifs](https://www.superboox.com/#)
-- [Confidentialité](https://www.superboox.com/#)
-- [Intégrations](https://www.superboox.com/#)
+- Fonctionnalités
+- Tarifs
+- Confidentialité
+- Intégrations
 
 ### Entreprise
 
-- [À propos](https://www.superboox.com/#)
-- [Blog](https://www.superboox.com/#)
-- [Contact](https://www.superboox.com/#)
+- À propos
+- Blog
+- Contact
 
 ### Support
 
-- [Centre d'aide](https://www.superboox.com/#)
-- [Documentation](https://www.superboox.com/#)
-- [Feuille de route du produit](https://www.superboox.com/#)
+- Centre d'aide
+- Documentation
+- Feuille de route du produit
 
 © 2025 Superboox. Tous droits réservés.

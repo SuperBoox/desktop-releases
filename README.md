@@ -7,7 +7,7 @@ GitHub Releases for SuperBoox
 
 # Superboox
 
-[How it works](https://www.superboox.com/#how-it-works) | [Pricing](https://www.superboox.com/#pricing) | [Contact us](https://www.superboox.com/#) | Log in
+How it works | Pricing | Contact us | Log in
 
 AI-POWERED BOOKKEEPING
 
@@ -101,21 +101,21 @@ AI-powered bookkeeping that makes accounting simple for everyone. No technical o
 
 ### Product
 
-- [Features](https://www.superboox.com/#)
-- [Pricing](https://www.superboox.com/#)
-- [Privacy](https://www.superboox.com/#)
-- [Integrations](https://www.superboox.com/#)
+- Features
+- Pricing
+- Privacy
+- Integrations
 
 ### Company
 
-- [About](https://www.superboox.com/#)
-- [Blog](https://www.superboox.com/#)
-- [Contact](https://www.superboox.com/#)
+- About
+- Blog
+- Contact
 
 ### Support
 
-- [Help Center](https://www.superboox.com/#)
-- [Documentation](https://www.superboox.com/#)
-- [Product Roadmap](https://www.superboox.com/#)
+- Help Center
+- Documentation
+- Product Roadmap
 
 © 2025 Superboox. All rights reserved.

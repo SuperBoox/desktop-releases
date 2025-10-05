@@ -7,7 +7,7 @@ SuperBoox 的 GitHub 发布页面
 
 # Superboox
 
-[工作原理](https://www.superboox.com/#how-it-works) | [定价](https://www.superboox.com/#pricing) | [联系我们](https://www.superboox.com/#) | 登录
+工作原理 | 定价 | 联系我们 | 登录
 
 人工智能驱动的簿记
 
@@ -101,21 +101,21 @@ SuperBoox 的 GitHub 发布页面
 
 ### 产品
 
-- [功能](https://www.superboox.com/#)
-- [定价](https://www.superboox.com/#)
-- [隐私](https://www.superboox.com/#)
-- [集成](https://www.superboox.com/#)
+- 功能
+- 定价
+- 隐私
+- 集成
 
 ### 公司
 
-- [关于](https://www.superboox.com/#)
-- [博客](https://www.superboox.com/#)
-- [联系方式](https://www.superboox.com/#)
+- 关于
+- 博客
+- 联系方式
 
 ### 支持
 
-- [帮助中心](https://www.superboox.com/#)
-- [文档](https://www.superboox.com/#)
-- [产品路线图](https://www.superboox.com/#)
+- 帮助中心
+- 文档
+- 产品路线图
 
 © 2025 Superboox. 保留所有权利。
