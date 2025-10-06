@@ -3,11 +3,8 @@
 Versions GitHub pour SuperBoox
 
 ---
-![Superboox](/icon.png)
 
 # Superboox
-
-Comment ça marche | Tarifs | Contactez-nous | Connexion
 
 COMPTABILITÉ ALIMENTÉE PAR L'IA
 
@@ -15,11 +12,7 @@ COMPTABILITÉ ALIMENTÉE PAR L'IA
 
 Aucune compétence en comptabilité n'est requise. Discutez simplement avec notre IA et regardez Superboox gérer automatiquement votre comptabilité en partie double.
 
-En savoir plus
-
 Aucune carte de crédit requise. Essai gratuit de 7 jours.
-
-![Interface de chat IA de Superboox](/placeholder.svg?height=600&width=800&text=AI+Chat+Interface)
 
 ## Pourquoi choisir Superboox ?
 
@@ -65,19 +58,13 @@ Dites simplement à notre IA quelles sont vos transactions en langage clair. "J'
 
 Notre IA gère automatiquement toute la comptabilité complexe en partie double, la catégorisation et la conformité.
 
-![Comment fonctionne Superboox](/placeholder.svg?height=500&width=600&text=How+Superboox+Works)
-
 ## Voyez-le en action
 
 Découvrez la puissance de la comptabilité pilotée par l'IA grâce à notre interface intuitive.
 
-![Interface de chat IA](/placeholder.svg?height=400&width=600&text=AI+Chat+Interface)
-
 ### Traitement du langage naturel
 
 Discutez naturellement avec notre IA - aucun jargon comptable requis
-
-![Tableau de bord financier](/placeholder.svg?height=400&width=600&text=Financial+Dashboard)
 
 ### Rapports magnifiques
 
@@ -87,35 +74,12 @@ Obtenez des informations grâce à des rapports financiers générés automatiqu
 
 Rejoignez des milliers de propriétaires d'entreprise qui sont déjà passés à la comptabilité alimentée par l'IA.
 
-Commencez votre essai gratuit
-
 Aucune carte de crédit requise • Essai gratuit de 7 jours • Annulez à tout moment
 
 ---
 
-![Superboox](/icon.png)
-
 ## Superboox
 
 La comptabilité alimentée par l'IA qui simplifie la comptabilité pour tout le monde. Aucune compétence technique ou comptable n'est requise.
-
-### Produit
-
-- Fonctionnalités
-- Tarifs
-- Confidentialité
-- Intégrations
-
-### Entreprise
-
-- À propos
-- Blog
-- Contact
-
-### Support
-
-- Centre d'aide
-- Documentation
-- Feuille de route du produit
 
 © 2025 Superboox. Tous droits réservés.

@@ -3,11 +3,8 @@
 SuperBoox 的 GitHub 发布页面
 
 ---
-![Superboox](/icon.png)
 
 # Superboox
-
-工作原理 | 定价 | 联系我们 | 登录
 
 人工智能驱动的簿记
 
@@ -15,11 +12,7 @@ SuperBoox 的 GitHub 发布页面
 
 无需会计技能。只需与我们的人工智能聊天，Superboox 将自动处理您的复式记账。
 
-了解更多
-
 无需信用卡。7天免费试用。
-
-![Superboox 人工智能聊天界面](/placeholder.svg?height=600&width=800&text=AI+Chat+Interface)
 
 ## 为什么选择 Superboox？
 
@@ -65,19 +58,13 @@ SuperBoox 的 GitHub 发布页面
 
 我们的人工智能会自动处理所有复杂的复式记账、分类和合规性。
 
-![Superboox 工作原理](/placeholder.svg?height=500&width=600&text=How+Superboox+Works)
-
 ## 看它如何运作
 
 通过我们直观的界面体验人工智能驱动的簿记的强大功能。
 
-![人工智能聊天界面](/placeholder.svg?height=400&width=600&text=AI+Chat+Interface)
-
 ### 自然语言处理
 
 与我们的人工智能自然地聊天——无需会计术语
-
-![财务仪表板](/placeholder.svg?height=400&width=600&text=Financial+Dashboard)
 
 ### 精美的报告
 
@@ -87,35 +74,12 @@ SuperBoox 的 GitHub 发布页面
 
 加入成千上万已经转向人工智能驱动簿记的企业主的行列。
 
-开始免费试用
-
 无需信用卡 • 7天免费试用 • 随时取消
 
 ---
 
-![Superboox](/icon.png)
-
 ## Superboox
 
 人工智能驱动的簿记，让每个人的会计都变得简单。无需技术或会计技能。
-
-### 产品
-
-- 功能
-- 定价
-- 隐私
-- 集成
-
-### 公司
-
-- 关于
-- 博客
-- 联系方式
-
-### 支持
-
-- 帮助中心
-- 文档
-- 产品路线图
 
 © 2025 Superboox. 保留所有权利。

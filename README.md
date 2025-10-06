@@ -1,13 +1,12 @@
 # SuperBoox Desktop Releases
 
+[Français](README-fr.md) | [中文](README-zh.md)
+
 GitHub Releases for SuperBoox
 
 ---
-![Superboox](/icon.png)
 
 # Superboox
-
-How it works | Pricing | Contact us | Log in
 
 AI-POWERED BOOKKEEPING
 
@@ -15,11 +14,7 @@ AI-POWERED BOOKKEEPING
 
 No accounting skills needed. Just chat with our AI and watch as Superboox handles your double-entry bookkeeping automatically.
 
-Learn more
-
 No credit card required. 7-day free trial.
-
-![Superboox AI Chat Interface](/placeholder.svg?height=600&width=800&text=AI+Chat+Interface)
 
 ## Why choose Superboox?
 
@@ -65,19 +60,13 @@ Simply tell our AI about your transactions in plain English. "I bought office su
 
 Our AI handles all the complex double-entry bookkeeping, categorization, and compliance automatically.
 
-![How Superboox Works](/placeholder.svg?height=500&width=600&text=How+Superboox+Works)
-
 ## See it in action
 
 Experience the power of AI-driven bookkeeping through our intuitive interface.
 
-![AI Chat Interface](/placeholder.svg?height=400&width=600&text=AI+Chat+Interface)
-
 ### Natural Language Processing
 
 Chat naturally with our AI - no accounting jargon required
-
-![Financial Dashboard](/placeholder.svg?height=400&width=600&text=Financial+Dashboard)
 
 ### Beautiful Reports
 
@@ -87,35 +76,12 @@ Get insights with automatically generated financial reports
 
 Join thousands of business owners who've already made the switch to AI-powered bookkeeping.
 
-Start Your Free Trial
-
 No credit card required • 7-day free trial • Cancel anytime
 
 ---
 
-![Superboox](/icon.png)
-
 ## Superboox
 
 AI-powered bookkeeping that makes accounting simple for everyone. No technical or accounting skills required.
-
-### Product
-
-- Features
-- Pricing
-- Privacy
-- Integrations
-
-### Company
-
-- About
-- Blog
-- Contact
-
-### Support
-
-- Help Center
-- Documentation
-- Product Roadmap
 
 © 2025 Superboox. All rights reserved.
